@@ -51,7 +51,7 @@ class Vdownload:
 
 				elif self.choice == "N":
 					print(Style.BRIGHT + Fore.GREEN +
-						  "Goodbye! Don't forget to star my Github repository at this link:")
+						  "Goodbye! Don't forget to star my Github repository at this link: https://github.com/vesel4akProjects/Vdownload")
 					sleep(4)
 					exit(0)
 
@@ -69,4 +69,5 @@ class Vdownload:
 
 
 if __name__ == "__main__":
+
 	Vdownload().main()
